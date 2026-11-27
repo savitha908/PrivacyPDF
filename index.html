@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PrivacyPDF — free, open-source PDF tools that process your documents in your browser.">
+  <meta name="theme-color" content="#101828">
+  <title>PrivacyPDF — PDF tools with privacy in mind</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="PrivacyPDF home"><span class="brand-mark">P</span><span>Privacy<span class="brand-accent">PDF</span></span></a>
+    <nav><a href="#tools">Tools</a><a href="#privacy">Privacy</a><a href="https://github.com/" target="_blank" rel="noopener">Open source ↗</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span class="status-dot"></span> FREE PDF TOOLS · OPEN SOURCE</div>
+      <h1>Your PDFs.<br><span>Handled with care.</span></h1>
+      <p class="hero-copy">Simple PDF tools for everyday work. Your selected files are processed in this browser and are not uploaded to a PrivacyPDF server.</p>
+      <a class="primary-link" href="#tools">Explore PDF tools <span>↓</span></a>
+      <div class="hero-art" aria-hidden="true"><div class="doc doc-back"><span>PDF</span><i></i><i></i><i></i></div><div class="doc doc-front"><div class="pdf-symbol">PDF</div><i></i><i></i><i></i><div class="shield">✓</div></div></div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading"><div><div class="eyebrow">THE TOOLBOX</div><h2>What do you need to do?</h2></div><p>Choose a tool to get started.</p></div>
+      <div class="tool-grid">
+        <article class="tool-card featured" data-tool="merge"><div class="tool-icon purple">⇄</div><h3>Merge PDF</h3><p>Combine multiple PDF files into one document.</p><button class="tool-button" data-open="merge">Choose files <span>→</span></button></article>
+        <article class="tool-card" data-tool="extract"><div class="tool-icon blue">▤</div><h3>Extract pages</h3><p>Save selected pages as a new PDF.</p><button class="tool-button" data-open="extract">Choose a PDF <span>→</span></button></article>
+        <article class="tool-card" data-tool="metadata"><div class="tool-icon green">⌕</div><h3>Metadata cleaner</h3><p>Inspect and clear common document properties.</p><button class="tool-button" data-open="metadata">Choose a PDF <span>→</span></button></article>
+        <article class="tool-card" data-tool="inspect"><div class="tool-icon orange">ⓘ</div><h3>PDF inspector</h3><p>Check page count and common document metadata.</p><button class="tool-button" data-open="inspect">Choose a PDF <span>→</span></button></article>
+      </div>
+    </section>
+
+    <section class="workspace" id="workspace" hidden>
+      <div class="workspace-head"><div><div class="eyebrow">PDF WORKSPACE</div><h2 id="workspace-title">Merge PDF</h2></div><button class="close-button" id="close-workspace" aria-label="Close tool">×</button></div>
+      <div class="workspace-panel">
+        <div id="drop-zone" class="drop-zone"><div class="upload-icon">↑</div><h3 id="upload-title">Select PDF files</h3><p id="upload-description">Choose files from your device. They stay in your browser.</p><label class="select-button" for="pdf-input">Select PDF files</label><input id="pdf-input" type="file" accept="application/pdf,.pdf" multiple></div>
+        <div id="file-list" class="file-list" hidden></div>
+        <div id="tool-options" class="tool-options" hidden></div>
+        <div class="workspace-actions"><div id="message" role="status" aria-live="polite"></div><button id="process-button" class="process-button" disabled>Process PDF</button></div>
+      </div>
+      <p class="workspace-note">Please keep an original copy of important documents. This starter tool does not provide certified secure redaction.</p>
+    </section>
+
+    <section class="privacy-section" id="privacy"><div class="privacy-icon">⌑</div><div><div class="eyebrow">PRIVACY BY DESIGN</div><h2>Your files stay on your device.</h2><p>PrivacyPDF uses browser-based PDF processing. Files selected for these tools are handled locally by the page; this project does not send PDF contents to a PrivacyPDF backend. The page loads its PDF library from a third-party CDN, and your browser still makes normal network requests to load the site.</p></div></section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark">P</span><span>Privacy<span class="brand-accent">PDF</span></span></a><p>Free tools. Open source. Privacy-minded.</p><span class="footer-small">A community project — not affiliated with Adobe or iLovePDF.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
